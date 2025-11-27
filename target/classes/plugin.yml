@@ -1,0 +1,12 @@
+name: AdvancedBedwars
+version: 1.0
+main: com.example.bedwars.BedwarsPlugin
+api-version: 1.20
+commands:
+  bw:
+    description: Main command for Bedwars
+    usage: /bw <command>
+permissions:
+  bedwars.admin:
+    description: Admin permissions for setup
+    default: op
